@@ -1,0 +1,53 @@
+[
+  {
+    "id": "doc-1796296850738-0v7bj",
+    "title": "Final Year Project",
+    "content": "<p>h<strong>ello this is our final year project document</strong></p><ol><li><p><em>Title is Smartphone inventory and demand </em><u>forecasting  </u> </p></li></ol><p></p>",
+    "ownerEmail": "nikita@ajaia-demo.local",
+    "shares": [
+      {
+        "userEmail": "reviewer@ajaia-demo.local",
+        "role": "VIEW"
+      }
+    ],
+    "createdAt": "2026-12-03T11:20:50.738Z",
+    "updatedAt": "2026-12-03T11:22:43.139Z"
+  },
+  {
+    "id": "doc-1796295998370-kg4ov",
+    "title": "sprint-notes",
+    "content": "<p># Sprint Notes</p><p>- Rich-text editing with TipTap is working<br />- Role-based sharing supports VIEW and EDIT</p>",
+    "ownerEmail": "nikita@ajaia-demo.local",
+    "shares": [
+      {
+        "userEmail": "reviewer@ajaia-demo.local",
+        "role": "VIEW"
+      }
+    ],
+    "createdAt": "2026-12-03T11:06:38.370Z",
+    "updatedAt": "2026-12-03T11:07:05.433Z"
+  },
+  {
+    "id": "doc-1796295526304-kco4t",
+    "title": "project ideas",
+    "content": "<ul><li><p>Key <em>feature</em><strong><em> build</em></strong></p></li></ul><p><strong>hello</strong></p><p></p>",
+    "ownerEmail": "nikita@ajaia-demo.local",
+    "shares": [],
+    "createdAt": "2026-12-03T10:58:46.304Z",
+    "updatedAt": "2026-12-03T11:02:51.912Z"
+  },
+  {
+    "id": "doc-welcome",
+    "title": "Product Spec & Notes",
+    "content": "<h2>Welcome to Ajaia Doc Workspace</h2><p>Create, rename, format text (<strong>Bold</strong>, <em>Italic</em>, <u>Underline</u>, lists), import <code>.txt</code> or <code>.md</code> files, and share with another user.</p>",
+    "ownerEmail": "nikita@ajaia-demo.local",
+    "shares": [
+      {
+        "userEmail": "reviewer@ajaia-demo.local",
+        "role": "VIEW"
+      }
+    ],
+    "createdAt": "2026-12-03T10:45:36.503Z",
+    "updatedAt": "2026-12-03T10:45:36.503Z"
+  }
+]
